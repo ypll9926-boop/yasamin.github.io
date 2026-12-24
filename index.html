@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fa"dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasmin | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="welcome-screen">
+    <h1 class="welcome-title">Welcome</h1>
+    <p class="welcome-subtitle">خوش اومدی</p>
+</div>
+
+    <header>
+        <div class="logo">YASAMIN.</div>
+
+         <nav>
+    <a href="#home">خانه</a>
+    <a href="#about">درباره من</a>
+    <a href="#projects">نمونه‌کارها</a>
+    <a href="#contact">ارتباط با من</a>
+</nav>
+    </header>
+
+    <main id="home">
+      <p class="welcome">به دنیای من خوش آمدید</p>
+      <div class="hero-label">
+    <span>CREATIVE PORTFOLIO</span>
+    <span>2026 — 2027</span>
+</div>
+
+<h1>اینجا نقطه شروع ایده‌های دیجیتال منه.</h1>
+<p class="typing-line">
+    <span id="typing-text"></span><span class="typing-cursor">|</span>
+</p>
+
+
+
+<p class="description">
+    من به طراحی وب‌سایت‌های زیبا، ساده و کاربردی علاقه‌مندم.
+    اینجا می‌توانید با مهارت‌ها و نمونه‌کارهای من آشنا شوید.
+</p>
+
+<a href="#projects" class="button">مشاهده نمونه‌کارها</a>
+<div class="hero-visual">
+    <span>Y</span>
+    <p>DESIGN · CREATIVITY · WEB</p>
+</div>
+    </main>
+
+<section id="projects">
+      <div class="projects-container">
+
+    <h2>نمونه‌کارهای من</h2>
+    <p class="projects-intro">
+        پروژه‌هایی که برای یادگیری، تمرین و توسعه مهارت‌های فنی انجام داده‌ام.
+    </p>
+
+    <div class="project-card">
+        <span class="project-number">01</span>
+        <h3>وب‌سایت رزومه شخصی</h3>
+        <p>
+            طراحی و پیاده‌سازی یک وب‌سایت شخصی برای معرفی مهارت‌ها،
+            توانایی‌ها و مسیر یادگیری در حوزه فناوری اطلاعات.
+        </p>
+        <span class="project-tech">HTML · CSS</span>
+        <a href="#home" class="project-link">مشاهده وب‌سایت ←</a>
+    </div>
+
+    <div class="project-card">
+        <span class="project-number">02</span>
+        <h3>تمرین‌های فنی و نرم‌افزاری</h3>
+        <h3>مستندسازی محیط Debian</h3>
+
+<p>
+    آشنایی عملی با سیستم‌عامل Debian، کار با ترمینال،
+    اجرای دستورات لینوکس و بررسی ابزارهای کاربردی این محیط.
+</p>
+        <span class="project-tech">Debian · Linux · Terminal</span>
+    </div>
+
+</div>
+</section>
+<section id="about">
+    <h2>درباره من</h2>
+
+    <p>
+        من یاسمین پهلوانی هستم، علاقه‌مند به دنیای فناوری اطلاعات،
+        سیستم‌عامل‌ها و طراحی وب. با Windows 11، Debian Linux،
+        VMware و محیط توسعه VS Code آشنایی دارم.
+        همچنین دارای گواهینامه آموزش Python از ایران دیجیتال هستم
+        و به یادگیری و توسعه مهارت‌های فنی علاقه‌مندم.
+    </p>
+</section>
+<section id="certificates">
+    <h2>مدارک و گواهینامه‌ها</h2>
+
+    <div class="certificate-card">
+        <span class="certificate-number">01</span>
+        <h3>گواهینامه Python</h3>
+        <p>دوره آموزشی پایتون</p>
+        <span class="project-tech">Iran Digital</span>
+    </div>
+</section>
+<section id="contact">
+    <p class="welcome">راه‌های ارتباطی</p>
+
+    <h2>با من در ارتباط باشید</h2>
+
+    <p class="about-text">
+        برای همکاری، پروژه‌های جدید و ارتباط بیشتر
+        می‌توانید از طریق های زیر من در تماس باشید.
+    </p>
+
+    <a href="mailto:ypll9926@gmil.com" class="button">
+        ارسال ایمیل
+    </a>
+    <a href="https://t.me/Yasaminpll" target="_blank" rel="noopener noreferrer" class="button">
+    ارتباط از طریق تلگرام
+</a>
+</section>
+<footer class="site-footer">
+    <h3>Yasamin Pahlavani</h3>
+
+    <p>علاقه‌مند به فناوری اطلاعات و توسعه وب</p>
+
+    <div class="footer-links">
+        <a href="mailto:yp119926@gmail.com">Email</a>
+        <a href="https://t.me/Yasaminpll" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Yasamin Pahlevani. All rights reserved.
+    </p>
+</footer>
+<script>
+window.addEventListener("load", function() {
+
+    setTimeout(function() {
+        document.querySelector(".welcome-screen").classList.add("hide");
+    }, 4000);
+
+});
+const typingText = document.getElementById("typing-text");
+
+const phrases = [
+    "Yasamin | Exploring the Digital World",
+    "Computer & Network Student",
+    "Learning. Creating. Growing."
+];
+
+let phraseIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    const currentPhrase = phrases[phraseIndex];
+
+    if (deleting) {
+        charIndex--;
+    } else {
+        charIndex++;
+    }
+
+    typingText.textContent = currentPhrase.substring(0, charIndex);
+
+    let speed = deleting ? 40 : 85;
+
+    if (!deleting && charIndex === currentPhrase.length) {
+        deleting = true;
+        speed = 1600;
+    } else if (deleting && charIndex === 0) {
+        deleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        speed = 400;
+    }
+
+    setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+</script>
+</body>
+</html>
